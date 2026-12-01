@@ -14,12 +14,14 @@ An exploration of BYU men's basketball rosters from 2005–2006 through 2026–2
 
 [Read the BYU Basketball Roster Analysis](posts/byu-roster-analysis.qmd)
 
----
-
-## Tutorials
-
 ### Identifying Basketball Possessions from NBA Play-by-Play Data
 
 A Python tutorial exploring how raw NBA play-by-play events can be grouped into individual possessions. I explain the process of identifying possession-ending events and transforming event-level data into a more useful structure for basketball analysis.
 
 [Read the NBA Possessions Tutorial](posts/nba-possessions.qmd)
+
+### My Reflections on *The Alignment Problem: Machine Learning and Human Values* by Brian Christian
+
+A reflection on the book *The Alignment Problem* by Brian Christian. I discuss some of Christian's main points regarding AI/Machine-Learning ethics and share my personal takeaways as an aspiring Data Scientist in an industry that is increasingly influenced by AI.
+
+[Read the Book Reflection Blog](posts/book-reflection.qmd)
