@@ -1,18 +1,33 @@
 
 ---
-title: "Welcome to My Portfolio!"
+title: "Hi, I’m Joseph!"
 toc: false
 ---
 
-## Hi, I'm Joseph!
+I'm a Statistics student at Brigham Young University with an emphasis in Data Science. My interests include statistical modeling, machine learning, data engineering, and developing tools that turn complex data into actionable insights.
 
-I'm a Statistics student at Brigham Young University with an emphasis in Data Science. I'm passionate about using data to solve practical problems, improve decision-making, and uncover meaningful insights. My interests include statistical modeling, data engineering, and developing tools that make data easier to analyze and interpret. While I enjoy exploring applications of data science across different fields, my primary interest is in sports analytics, particularly basketball.
-
-I currently work with the Utah Jazz in game presentation and as a student researcher at BYU, where I study NBA playoff performance using statistical models. This portfolio highlights some of the projects I've worked on in Python and R.
+I currently work with the Utah Jazz as a Statistics Producer/Vixi Software Operator and as a student researcher at BYU studying NBA playoff performance. This portfolio showcases my work across sports analytics and applied data science.
 
 [Learn more about me](about.qmd) | [Read my blog](blog.qmd)
 
 ## Featured Projects
+
+### NBA Clutch Shot Analysis
+We analyzed NBA clutch shooting performance using Beta-Binomial Bayesian models to determine whether players shoot more efficiently in clutch situations compared to non-clutch situations. We incorporated historical shooting data to construct player-specific prior distributions and used posterior simulations to quantify differences in effective field goal percentage. My contributions included data collection, data cleaning, player identification across data sources, and the development of player-specific Bayesian prior distributions.
+
+**Tools:** R, tidyverse, Bayesian Modeling, Data Visualization
+
+[Github Repository](https://github.com/jackson-justice/nba-clutch-analysis) |
+[Read the Report](reports/final_report.pdf)
+
+### Utah National Parks Analysis
+We created a custom dataset of Utah National Parks visitation data from 1979 to 2025 and analyzed trends in visitation patterns over time with respect to park, month, and year. We also explored the relationship between visitation and weather patterns, including temperature, preciptiation, wind, etc. The project includes a Streamlit app that allows users to explore the data and trends interactively. My contributions included data collection, web development, Streamlit app development, and creation of a custom python package for data cleaning and analysis.
+
+**Tools:** Python, pandas, Streamlit
+
+[Github Repository](https://github.com/Joseph-Asay/utah_national_parks_analysis) |
+[Project Website](https://joseph-asay.github.io/utah_national_parks_analysis/) |
+[Streamlit App](https://utah-parks-weather.streamlit.app/)
 
 ### NBA Possession Identification
 
@@ -20,15 +35,8 @@ I built a tutorial showing how to turn NBA play-by-play events into groups of po
 
 **Tools:** Python, pandas, nba_api
 
-[GitHub Repository](https://github.com/Joseph-Asay/github_pages_portfolio) | [Read the Tutorial](posts/nba-possessions.qmd)
-
-### BYU Basketball Roster Analysis
-
-I scraped and cleaned 22 seasons of BYU men's basketball rosters, then used pandas to compare height and hometown patterns across three coaching eras. The project explores how roster composition has changed over time, particularly in player height and international representation.
-
-**Tools:** Python, requests, BeautifulSoup, pandas
-
-[GitHub Repository](https://github.com/Joseph-Asay/byu-basketball-roster-analysis) | [Read the Blog Post](posts/byu-roster-analysis.qmd)
+[GitHub Repository](https://github.com/Joseph-Asay/github_pages_portfolio) |
+[Read the Tutorial](posts/nba-possessions.qmd)
 
 ### MLB Agentic Data Analysis Assistant
 
@@ -38,10 +46,20 @@ I developed an AI-powered chatbot that answers natural-language questions about 
 
 [GitHub Repository](https://github.com/Joseph-Asay/MLB_Agentic_Chatbot)
 
+### BYU Basketball Roster Analysis
+
+I scraped and cleaned 22 seasons of BYU men's basketball rosters, then used pandas to compare height and hometown patterns across three coaching eras. The project explores how roster composition has changed over time, particularly in player height and international representation.
+
+**Tools:** Python, requests, BeautifulSoup, pandas
+
+[GitHub Repository](https://github.com/Joseph-Asay/byu-basketball-roster-analysis) |
+[Read the Blog Post](posts/byu-roster-analysis.qmd)
+
 ### Airport Flight Delay Analysis
 
 I analyzed U.S. domestic flight delays using regression models in R. I used logistic regression to study which pre-flight factors predict whether a flight is delayed and multiple linear regression to examine delay severity.
 
 **Tools:** R, logistic regression, multiple linear regression
 
-[GitHub Repository](https://github.com/Joseph-Asay/Flight_Delay_Analysis)
+[GitHub Repository](https://github.com/Joseph-Asay/Flight_Delay_Analysis) |
+[Read the Report](reports/flight_regression.pdf)

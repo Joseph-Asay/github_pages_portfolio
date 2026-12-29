@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - reports/
 
 website:
   title: "Joseph Asay | Data Science Portfolio"
@@ -13,6 +15,13 @@ website:
       - about.qmd
       - href: blog.qmd
         text: Blog
+    right:
+      - icon: github
+        href: https://github.com/Joseph-Asay
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/joseph-asay-10653436b/
+        aria-label: LinkedIn
 
 format:
   html:

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Welcome to My Portfolio! – Joseph Asay | Data Science Portfolio</title>
+<title>Hi, I’m Joseph! – Joseph Asay | Data Science Portfolio</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -108,6 +108,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Blog</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Joseph-Asay"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/joseph-asay-10653436b/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -124,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Welcome to My Portfolio!</h1>
+<h1 class="title">Hi, I’m Joseph!</h1>
 </div>
 
 
@@ -141,25 +153,28 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="hi-im-joseph" class="level2">
-<h2 class="anchored" data-anchor-id="hi-im-joseph">Hi, I’m Joseph!</h2>
-<p>I’m a Statistics student at Brigham Young University with an emphasis in Data Science. I’m passionate about using data to solve practical problems, improve decision-making, and uncover meaningful insights. My interests include statistical modeling, data engineering, and developing tools that make data easier to analyze and interpret. While I enjoy exploring applications of data science across different fields, my primary interest is in sports analytics, particularly basketball.</p>
-<p>I currently work with the Utah Jazz in game presentation and as a student researcher at BYU, where I study NBA playoff performance using statistical models. This portfolio highlights some of the projects I’ve worked on in Python and R.</p>
+<p>I’m a Statistics student at Brigham Young University with an emphasis in Data Science. My interests include statistical modeling, machine learning, data engineering, and developing tools that turn complex data into actionable insights.</p>
+<p>I currently work with the Utah Jazz as a Statistics Producer/Vixi Software Operator and as a student researcher at BYU studying NBA playoff performance. This portfolio showcases my work across sports analytics and applied data science.</p>
 <p><a href="./about.html">Learn more about me</a> | <a href="./blog.html">Read my blog</a></p>
-</section>
 <section id="featured-projects" class="level2">
 <h2 class="anchored" data-anchor-id="featured-projects">Featured Projects</h2>
+<section id="nba-clutch-shot-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="nba-clutch-shot-analysis">NBA Clutch Shot Analysis</h3>
+<p>We analyzed NBA clutch shooting performance using Beta-Binomial Bayesian models to determine whether players shoot more efficiently in clutch situations compared to non-clutch situations. We incorporated historical shooting data to construct player-specific prior distributions and used posterior simulations to quantify differences in effective field goal percentage. My contributions included data collection, data cleaning, player identification across data sources, and the development of player-specific Bayesian prior distributions.</p>
+<p><strong>Tools:</strong> R, tidyverse, Bayesian Modeling, Data Visualization</p>
+<p><a href="https://github.com/jackson-justice/nba-clutch-analysis">Github Repository</a> | <a href="reports/final_report.pdf">Read the Report</a></p>
+</section>
+<section id="utah-national-parks-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="utah-national-parks-analysis">Utah National Parks Analysis</h3>
+<p>We created a custom dataset of Utah National Parks visitation data from 1979 to 2025 and analyzed trends in visitation patterns over time with respect to park, month, and year. We also explored the relationship between visitation and weather patterns, including temperature, preciptiation, wind, etc. The project includes a Streamlit app that allows users to explore the data and trends interactively. My contributions included data collection, web development, Streamlit app development, and creation of a custom python package for data cleaning and analysis.</p>
+<p><strong>Tools:</strong> Python, pandas, Streamlit</p>
+<p><a href="https://github.com/Joseph-Asay/utah_national_parks_analysis">Github Repository</a> | <a href="https://joseph-asay.github.io/utah_national_parks_analysis/">Project Website</a> | <a href="https://utah-parks-weather.streamlit.app/">Streamlit App</a></p>
+</section>
 <section id="nba-possession-identification" class="level3">
 <h3 class="anchored" data-anchor-id="nba-possession-identification">NBA Possession Identification</h3>
 <p>I built a tutorial showing how to turn NBA play-by-play events into groups of possessions. Using <code>nba_api</code> and pandas, I identify common possession-ending events and assign possession IDs to the rows. The project also explains exceptions and limitations of this simplified approach.</p>
 <p><strong>Tools:</strong> Python, pandas, nba_api</p>
 <p><a href="https://github.com/Joseph-Asay/github_pages_portfolio">GitHub Repository</a> | <a href="./posts/nba-possessions.html">Read the Tutorial</a></p>
-</section>
-<section id="byu-basketball-roster-analysis" class="level3">
-<h3 class="anchored" data-anchor-id="byu-basketball-roster-analysis">BYU Basketball Roster Analysis</h3>
-<p>I scraped and cleaned 22 seasons of BYU men’s basketball rosters, then used pandas to compare height and hometown patterns across three coaching eras. The project explores how roster composition has changed over time, particularly in player height and international representation.</p>
-<p><strong>Tools:</strong> Python, requests, BeautifulSoup, pandas</p>
-<p><a href="https://github.com/Joseph-Asay/byu-basketball-roster-analysis">GitHub Repository</a> | <a href="./posts/byu-roster-analysis.html">Read the Blog Post</a></p>
 </section>
 <section id="mlb-agentic-data-analysis-assistant" class="level3">
 <h3 class="anchored" data-anchor-id="mlb-agentic-data-analysis-assistant">MLB Agentic Data Analysis Assistant</h3>
@@ -167,11 +182,17 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Tools:</strong> Python, pandas, Gemini API</p>
 <p><a href="https://github.com/Joseph-Asay/MLB_Agentic_Chatbot">GitHub Repository</a></p>
 </section>
+<section id="byu-basketball-roster-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="byu-basketball-roster-analysis">BYU Basketball Roster Analysis</h3>
+<p>I scraped and cleaned 22 seasons of BYU men’s basketball rosters, then used pandas to compare height and hometown patterns across three coaching eras. The project explores how roster composition has changed over time, particularly in player height and international representation.</p>
+<p><strong>Tools:</strong> Python, requests, BeautifulSoup, pandas</p>
+<p><a href="https://github.com/Joseph-Asay/byu-basketball-roster-analysis">GitHub Repository</a> | <a href="./posts/byu-roster-analysis.html">Read the Blog Post</a></p>
+</section>
 <section id="airport-flight-delay-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="airport-flight-delay-analysis">Airport Flight Delay Analysis</h3>
 <p>I analyzed U.S. domestic flight delays using regression models in R. I used logistic regression to study which pre-flight factors predict whether a flight is delayed and multiple linear regression to examine delay severity.</p>
 <p><strong>Tools:</strong> R, logistic regression, multiple linear regression</p>
-<p><a href="https://github.com/Joseph-Asay/Flight_Delay_Analysis">GitHub Repository</a></p>
+<p><a href="https://github.com/Joseph-Asay/Flight_Delay_Analysis">GitHub Repository</a> | <a href="reports/flight_regression.pdf">Read the Report</a></p>
 
 
 </section>
